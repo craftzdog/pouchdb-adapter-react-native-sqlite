@@ -371,8 +371,8 @@ importers:
         specifier: 0.88.2
         version: 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@react-native/codegen':
-        specifier: 0.88.1
-        version: 0.88.1(@babel/core@7.29.17(supports-color@8.1.1))
+        specifier: 0.88.2
+        version: 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))
       '@react-native/gradle-plugin':
         specifier: 0.88.1
         version: 0.88.1
