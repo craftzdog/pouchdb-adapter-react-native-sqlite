@@ -290,7 +290,7 @@ importers:
         version: 5.1.1(vite@8.4.1(terser@5.51.2)(yaml@2.9.1))
       vitest-native:
         specifier: ^0.16.0
-        version: 0.16.0(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.1(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.1(terser@5.51.2)(yaml@2.9.1)))
+        version: 0.16.1(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.1(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.1(terser@5.51.2)(yaml@2.9.1)))
 
   example:
     dependencies:
@@ -5634,8 +5634,8 @@ packages:
       yaml:
         optional: true
 
-  vitest-native@0.16.0:
-    resolution: {integrity: sha512-Ga5wu6/dVk5rINlIO/Oqo8MGG5oSsTgSuptXu1f+tUUFIdwNdkA4zHiyzlQCYEXaQaZfx0bhx/xE8UzHsIqeoQ==}
+  vitest-native@0.16.1:
+    resolution: {integrity: sha512-Gjz5MZ6s40ITOqcaDDzocLD0ROLDzTc/CjKgWYPo8vWh+3UpAzpbgoi15RJauGHsYf0JX7kOrqPxSu0DbmPyag==}
     engines: {node: '>=22.22.3 <23 || >=24.12.0 <25 || >=26.0.0'}
     hasBin: true
     peerDependencies:
@@ -11534,7 +11534,7 @@ snapshots:
       terser: 5.51.2
       yaml: 2.9.1
 
-  vitest-native@0.16.0(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.1(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.1(terser@5.51.2)(yaml@2.9.1))):
+  vitest-native@0.16.1(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.1(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.1(terser@5.51.2)(yaml@2.9.1))):
     dependencies:
       flow-remove-types: 2.340.0
       magic-string: 1.4.5
