@@ -371,8 +371,8 @@ importers:
         specifier: 0.89.0
         version: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@react-native/codegen':
-        specifier: 0.88.2
-        version: 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))
+        specifier: 0.89.0
+        version: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))
       '@react-native/gradle-plugin':
         specifier: 0.88.1
         version: 0.88.1
@@ -1915,12 +1915,6 @@ packages:
 
   '@react-native/codegen@0.88.1':
     resolution: {integrity: sha512-URPgPhnsxqeQSLyTRVzhZZ8iNXtZdR1Jop6lqaQacymvl3byghXisNIRR1YyG6PbXUfzPan5Jmz/kPhUUsZ2Yw==}
-    engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
-    peerDependencies:
-      '@babel/core': '*'
-
-  '@react-native/codegen@0.88.2':
-    resolution: {integrity: sha512-ghUtN8yszpUdMQD05veBTPC1uk0mdACAL16XPcKO4HbDgaZPxMD02jPobxDGaoQEbA2o1SjTqABh7Z0qs1zQCg==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
     peerDependencies:
       '@babel/core': '*'
@@ -7712,16 +7706,6 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.17(supports-color@8.1.1)
       '@babel/parser': 7.29.14
-      flow-parser: 0.327.0
-      invariant: 2.2.4
-      nullthrows: 1.1.1
-      tinyglobby: 0.2.17
-      yargs: 17.7.3
-
-  '@react-native/codegen@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))':
-    dependencies:
-      '@babel/core': 7.29.17(supports-color@8.1.1)
-      '@babel/parser': 7.29.17
       flow-parser: 0.327.0
       invariant: 2.2.4
       nullthrows: 1.1.1
