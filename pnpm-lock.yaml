@@ -235,8 +235,8 @@ importers:
         specifier: 20.2.0
         version: 20.2.0(supports-color@8.1.1)(typescript@7.0.2)
       '@react-native/babel-preset':
-        specifier: 0.88.2
-        version: 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: 0.89.0
+        version: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@release-it/conventional-changelog':
         specifier: ^9.0.2
         version: 9.0.4(conventional-commits-filter@5.0.0)(conventional-commits-parser@6.4.0)(release-it@17.11.0(supports-color@8.1.1)(typescript@7.0.2))
@@ -290,7 +290,7 @@ importers:
         version: 5.1.1(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))
       vitest-native:
         specifier: ^0.16.0
-        version: 0.16.1(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.2(terser@5.51.2)(yaml@2.9.1)))
+        version: 0.16.1(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.2(terser@5.51.2)(yaml@2.9.1)))
 
   example:
     dependencies:
@@ -368,8 +368,8 @@ importers:
         specifier: 20.2.0
         version: 20.2.0
       '@react-native/babel-preset':
-        specifier: 0.88.2
-        version: 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: 0.89.0
+        version: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@react-native/codegen':
         specifier: 0.88.2
         version: 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))
@@ -1897,8 +1897,8 @@ packages:
     resolution: {integrity: sha512-2r7aeE3dXu3hawHNYHgazWQl9MJNjcnA/gxLApFK2gPMxBCLiQOHVUSaemDQz4mKPs5svulbhtDehxo6LzTzpQ==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
 
-  '@react-native/babel-plugin-codegen@0.88.2':
-    resolution: {integrity: sha512-YtJCKfzFnGKOAGRrJhNTvs/eRlD+Fs8TIB74mWl9ZWWdM6rrfebaYb/PtNvqK8ZpwvBpJk9UROw3HCNup9UFYg==}
+  '@react-native/babel-plugin-codegen@0.89.0':
+    resolution: {integrity: sha512-QO689+qOiaFNjmOiqPR2FIZlFxZm1Ie0FKECCvDyof8b05d8M0ZFylyLx0W0re+iZFGXjfyonNVPAgWuEhi6GQ==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
 
   '@react-native/babel-preset@0.88.1':
@@ -1907,8 +1907,8 @@ packages:
     peerDependencies:
       '@babel/core': '*'
 
-  '@react-native/babel-preset@0.88.2':
-    resolution: {integrity: sha512-8U8aNrgK4xSZK+Ci4pJx9DYdfRUId0qTBchLUrsO5btKzkKQsisR2twDgxmP6j/DL5QtT21HlY4QtR6aQG8fSg==}
+  '@react-native/babel-preset@0.89.0':
+    resolution: {integrity: sha512-Fgk/gI1aDJu9EBqllWL8iDgLmEUZ2pXKxf34X1mxRnzly15hTDpufmH6rPdJ7UrCGuiaWdnH0i5EnLlVY6udiw==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
     peerDependencies:
       '@babel/core': '*'
@@ -1921,6 +1921,12 @@ packages:
 
   '@react-native/codegen@0.88.2':
     resolution: {integrity: sha512-ghUtN8yszpUdMQD05veBTPC1uk0mdACAL16XPcKO4HbDgaZPxMD02jPobxDGaoQEbA2o1SjTqABh7Z0qs1zQCg==}
+    engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
+    peerDependencies:
+      '@babel/core': '*'
+
+  '@react-native/codegen@0.89.0':
+    resolution: {integrity: sha512-lPtetWm+kLmwEsag+W+7SK2tuGcAGVAA6eFRi4m/iKJU1aoMoOqiqYtOtaie9M2XtFcCoUag7br8okAFmx6jLw==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
     peerDependencies:
       '@babel/core': '*'
@@ -7622,10 +7628,10 @@ snapshots:
       - '@babel/core'
       - supports-color
 
-  '@react-native/babel-plugin-codegen@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@react-native/babel-plugin-codegen@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/traverse': 7.29.17(supports-color@8.1.1)
-      '@react-native/codegen': 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))
+      '@react-native/codegen': 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))
     transitivePeerDependencies:
       - '@babel/core'
       - supports-color
@@ -7668,7 +7674,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@react-native/babel-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@react-native/babel-preset@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.17(supports-color@8.1.1)
       '@babel/plugin-proposal-export-default-from': 7.29.7(@babel/core@7.29.17(supports-color@8.1.1))
@@ -7683,25 +7689,21 @@ snapshots:
       '@babel/plugin-transform-classes': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-destructuring': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-flow-strip-types': 7.29.7(@babel/core@7.29.17(supports-color@8.1.1))
-      '@babel/plugin-transform-for-of': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-modules-commonjs': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-named-capturing-groups-regex': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))
-      '@babel/plugin-transform-nullish-coalescing-operator': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))
-      '@babel/plugin-transform-optional-catch-binding': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))
-      '@babel/plugin-transform-optional-chaining': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-private-methods': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-private-property-in-object': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-react-display-name': 7.29.7(@babel/core@7.29.17(supports-color@8.1.1))
       '@babel/plugin-transform-react-jsx': 7.29.7(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.17(supports-color@8.1.1))
       '@babel/plugin-transform-react-jsx-source': 7.29.7(@babel/core@7.29.17(supports-color@8.1.1))
-      '@babel/plugin-transform-regenerator': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-runtime': 7.29.7(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/plugin-transform-typescript': 7.29.9(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/plugin-transform-unicode-property-regex': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))
       '@babel/plugin-transform-unicode-regex': 7.29.17(@babel/core@7.29.17(supports-color@8.1.1))
-      '@react-native/babel-plugin-codegen': 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
+      '@react-native/babel-plugin-codegen': 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
       babel-plugin-transform-flow-enums: 0.0.2(@babel/core@7.29.17(supports-color@8.1.1))
-      flow-parser: 0.327.0
+      flow-parser: 0.336.0
       react-refresh: 0.14.2
     transitivePeerDependencies:
       - supports-color
@@ -7721,6 +7723,16 @@ snapshots:
       '@babel/core': 7.29.17(supports-color@8.1.1)
       '@babel/parser': 7.29.17
       flow-parser: 0.327.0
+      invariant: 2.2.4
+      nullthrows: 1.1.1
+      tinyglobby: 0.2.17
+      yargs: 17.7.3
+
+  '@react-native/codegen@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))':
+    dependencies:
+      '@babel/core': 7.29.17(supports-color@8.1.1)
+      '@babel/parser': 7.29.17
+      flow-parser: 0.336.0
       invariant: 2.2.4
       nullthrows: 1.1.1
       tinyglobby: 0.2.17
@@ -11534,7 +11546,7 @@ snapshots:
       terser: 5.51.2
       yaml: 2.9.1
 
-  vitest-native@0.16.1(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))):
+  vitest-native@0.16.1(@babel/core@7.29.17(supports-color@8.1.1))(@react-native/babel-preset@0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))(vitest@5.1.1(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))):
     dependencies:
       flow-remove-types: 2.340.0
       magic-string: 1.4.5
@@ -11543,7 +11555,7 @@ snapshots:
       vitest: 5.1.1(vite@8.4.2(terser@5.51.2)(yaml@2.9.1))
     optionalDependencies:
       '@babel/core': 7.29.17(supports-color@8.1.1)
-      '@react-native/babel-preset': 0.88.2(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
+      '@react-native/babel-preset': 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
 
   vitest@5.1.1(vite@8.4.2(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
