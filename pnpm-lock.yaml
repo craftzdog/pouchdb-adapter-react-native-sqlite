@@ -374,8 +374,8 @@ importers:
         specifier: 0.89.0
         version: 0.89.0(@babel/core@7.29.17(supports-color@8.1.1))
       '@react-native/gradle-plugin':
-        specifier: 0.88.1
-        version: 0.88.1
+        specifier: 0.89.0
+        version: 0.89.0
       '@react-native/metro-config':
         specifier: 0.88.1
         version: 0.88.1(@babel/core@7.29.17(supports-color@8.1.1))(supports-color@8.1.1)
@@ -1951,6 +1951,10 @@ packages:
 
   '@react-native/gradle-plugin@0.88.1':
     resolution: {integrity: sha512-zalxoJJ/m5kxLnBy9I1zYrx4jaPxPXdys8DeROvrSOa3pSQkTwVVXRZ4FkXCdGodVA9KR2WitplDo/URNjyvFA==}
+    engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
+
+  '@react-native/gradle-plugin@0.89.0':
+    resolution: {integrity: sha512-tml4a/BpcNhNfUkkRDbUi8C3WKN6yuykNFMDDWiTUrR+yuJQiLxrWVCnK/Lt7guLJkP90ZnnFSmPH9qZzhLNkg==}
     engines: {node: ^22.13.0 || ^24.3.0 || >= 26.0.0}
 
   '@react-native/js-polyfills@0.88.1':
@@ -7767,6 +7771,8 @@ snapshots:
       - utf-8-validate
 
   '@react-native/gradle-plugin@0.88.1': {}
+
+  '@react-native/gradle-plugin@0.89.0': {}
 
   '@react-native/js-polyfills@0.88.1': {}
 
