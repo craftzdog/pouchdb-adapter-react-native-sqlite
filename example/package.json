@@ -28,7 +28,7 @@
     "react-native": "0.88.1",
     "react-native-nitro-modules": "0.37.2",
     "react-native-quick-base64": "3.0.3",
-    "react-native-quick-crypto": "1.1.10",
+    "react-native-quick-crypto": "1.1.11",
     "react-native-url-polyfill": "3.0.0"
   },
   "devDependencies": {
