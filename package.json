@@ -94,7 +94,7 @@
     "oxlint": "^1.94.0",
     "oxlint-plugin-react-native": "^0.2.44",
     "react": "19.3.1",
-    "react-native": "0.88.1",
+    "react-native": "0.89.0",
     "react-native-builder-bob": "^0.44.0",
     "release-it": "^17.10.0",
     "tsrs": "7.1.0-rc.3",
