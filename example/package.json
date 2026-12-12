@@ -41,7 +41,7 @@
     "@react-native/babel-preset": "0.89.0",
     "@react-native/codegen": "0.89.0",
     "@react-native/gradle-plugin": "0.89.0",
-    "@react-native/metro-config": "0.88.1",
+    "@react-native/metro-config": "0.89.0",
     "@react-native/typescript-config": "0.88.1",
     "@types/chai": "^5.2.3",
     "@types/debug": "^4.1.13",
