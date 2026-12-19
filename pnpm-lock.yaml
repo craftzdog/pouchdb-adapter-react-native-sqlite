@@ -263,7 +263,7 @@ importers:
         version: 1.98.0
       oxlint-plugin-react-native:
         specifier: ^0.2.44
-        version: 0.2.48(oxlint@1.98.0)
+        version: 0.2.49(oxlint@1.98.0)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -1751,8 +1751,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@oxlint/plugins@1.97.0':
-    resolution: {integrity: sha512-8gNwgIg89/v9asupdwKOOapwDbDBDsLO9h9YYGCbg7oUe6UECENHST/4r92L5kwOOR+y853P2SI190gWru4K4g==}
+  '@oxlint/plugins@1.98.0':
+    resolution: {integrity: sha512-yOZ4Fq7szYty3KwAYADr66WhT27kwK41U26WgV08pWkp27WZFtdjuwJSzzgp5bTmSQe/q9DA1MU0W+j+KbXtZw==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
   '@pkgjs/parseargs@0.11.0':
@@ -4486,8 +4486,8 @@ packages:
       vite-plus:
         optional: true
 
-  oxlint-plugin-react-native@0.2.48:
-    resolution: {integrity: sha512-+SbPQPvOyBFYktr4osNlxzHGju4bIG00/ybxJmTSjsRRpwil0PKxpqrpWI5JMV1LIESaIRvDH+Ke5tghV/9qaA==}
+  oxlint-plugin-react-native@0.2.49:
+    resolution: {integrity: sha512-gyaWVjrwRKy6xlvkYLv1xlrKeEn3qC10RFlKo1K3eoGU39YAXH55BmZ/pbFNiJwEdFRHzDj4O94R+Fu3307g0Q==}
     peerDependencies:
       oxlint: '>=1.0.0'
 
@@ -7288,7 +7288,7 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.98.0':
     optional: true
 
-  '@oxlint/plugins@1.97.0': {}
+  '@oxlint/plugins@1.98.0': {}
 
   '@pkgjs/parseargs@0.11.0':
     optional: true
@@ -10149,9 +10149,9 @@ snapshots:
       '@oxfmt/binding-win32-ia32-msvc': 0.83.0
       '@oxfmt/binding-win32-x64-msvc': 0.83.0
 
-  oxlint-plugin-react-native@0.2.48(oxlint@1.98.0):
+  oxlint-plugin-react-native@0.2.49(oxlint@1.98.0):
     dependencies:
-      '@oxlint/plugins': 1.97.0
+      '@oxlint/plugins': 1.98.0
       oxlint: 1.98.0
 
   oxlint@1.98.0:
